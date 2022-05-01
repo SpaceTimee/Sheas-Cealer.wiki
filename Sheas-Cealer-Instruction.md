@@ -2,7 +2,7 @@
 软件运行依赖 .Net5 运行环境 (Runtime 和 SDK)，如有需要可在[此处](https://dotnet.microsoft.com/zh-cn/download/dotnet/5.0)下载
 
 ## 启动 SNI 伪造
-在输入框中填入任意一个以 Chromium 作为内核的浏览器的 绝对路径 (包括但不限于 Chrome，Edge，Brave)，点击启动将自动打开所选浏览器，此时便可在打开的浏览器中 根据伪造规则 直连访问 SNI 伪造后的网站
+在输入框中填入任意一个以 Chromium 作为内核的浏览器的 绝对路径 (包括但不限于 [Chrome](https://www.google.com/intl/zh-CN/chrome/)，[Edge](https://www.microsoft.com/zh-cn/edge)，[Brave](https://brave.com/zh/download/))，点击启动将自动打开所选浏览器，此时便可在打开的浏览器中 根据伪造规则 直连访问 SNI 伪造后的网站
 
 ## 启用 Clash 代理
 SNI 伪造后部分网站可能因 SSL 证书不匹配 而依然无法打开 (例如 [Pixiv](https://www.pixiv.net/))，点击代理将自动开启一个 Clash 本地空代理，此时便可正常直连访问因 SSL 证书不匹配 而无法打开的网站，点击停代即可自动关闭代理
