@@ -1,3 +1,4 @@
+## 主要词汇:
 1. **SNI 伪造**: 即[域前置技术](https://zh.wikipedia.org/wiki/%E5%9F%9F%E5%89%8D%E7%BD%AE)，通过修改 SNI 头以规避审查
 
 2. **伪造规则 / Cealing Host**: 即 Sheas Cealer 安装根目录下的 Cealing-Host.json 配置文件，定义了 Sheas Cealer 应对哪些网站进行 SNI 伪造 以及如何伪造，该文件可通过点击 Sheas Cealer 主窗口上的**编辑**按钮自动打开，有关如何如何编辑 Cealing-Host.json 的相关文档，请参阅 [Sheas Cealer Instruction](https://github.com/SpaceTimee/Sheas-Cealer/wiki/Sheas-Cealer-Instruction#%E7%BC%96%E8%BE%91%E4%BC%AA%E9%80%A0%E8%A7%84%E5%88%99)
@@ -5,3 +6,8 @@
 3. **内置伪造规则**: 即 Sheas Cealer 初次安装时内置的伪造规则，Sheas Cealer 自动更新时不会覆盖已有的伪造规则，因此如果有更新伪造规则的需要应手动覆盖或修改
 
 4. **Cealing Host 存储库**: 即[该存储库](https://github.com/SpaceTimee/Cealing-Host)，用于管理最新的内置伪造规则，Sheas Cealer 每次发行新版时将同步使用该存储库的内置伪造规则
+
+## 次要词汇:
+1. Ceal: 即 Conceal，vt. 隐藏，衍生词: Cealing: adj. 隐藏的，Cealed: adj. 被隐藏的，Cealer: n. 隐藏者
+
+2. Clash: 即[该项目](https://github.com/Dreamacro/clash)，一只基于 Go 语言的网络连接代理内核
