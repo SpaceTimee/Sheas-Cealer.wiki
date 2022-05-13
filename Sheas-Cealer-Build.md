@@ -8,7 +8,7 @@
 3. 将 Cealing-Clash.exe 放置在 Sheas-Cealer.exe 的生成目录下
 
 ## 2. 填充 Cealing-Host.json
-1. 将包含伪造规则的 Cealing-Host.json 放置在 Sheas-Cealer.exe 的生成目录下
+1. 将包含伪造规则的 Cealing-Host.json (获取方式请参阅其他文档) 放置在 Sheas-Cealer.exe 的生成目录下
 
 ## 3. 构建 Sheas-Cealer.exe
 1. 还原 Sheas-Cealer 项目所需的 Nuget 包
