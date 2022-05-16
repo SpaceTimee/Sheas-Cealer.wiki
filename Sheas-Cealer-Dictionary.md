@@ -10,6 +10,6 @@
 ## 次要词汇
 1. Ceal: 即 Conceal，vt. 隐藏。衍生词: Cealing: adj. 隐藏的，Cealed: adj. 被隐藏的，Cealer: n. 隐藏者
 
-2. 停代: 即停止软件内置的 Clash 空代理，为了视觉上的统一而采用简写形式
+2. 停代: 即停止软件内置的 Clash 空代理，为了视觉上的统一而采用的简写形式
 
 3. Clash: 即[该项目](https://github.com/Dreamacro/clash)，一只基于 Go 语言的网络连接代理内核
