@@ -6,4 +6,4 @@
 
 * **Clash 配置文件 (Country.mmdb)**: [Jsdelivr](https://cdn.jsdelivr.net/npm/geolite2-country/)
 
-> 注: 除此之外，以上所有配置文件还可以在 Sheas Cealer 的安装根目录下获取
+> 注: 以上途径用于获取最新的配置文件，除此之外，以上所有配置文件还可以在 Sheas Cealer 的安装根目录下获取
