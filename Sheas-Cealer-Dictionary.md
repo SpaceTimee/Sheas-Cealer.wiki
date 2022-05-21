@@ -8,6 +8,4 @@
 
 5. **代理规则**: 即 Sheas Cealer 安装根目录下的 config.yaml 配置文件，用于控制 内置 Clash (Cealing-Clash.exe) 的代理行为，该文件可通过点击 Sheas Cealer 主窗口上的**代理规则**按钮自动打开，有关如何如何编辑 config.yaml 的相关文档，请参阅 [Clash Configuration](https://github.com/Dreamacro/clash/wiki/configuration)
 
-> 注: 代理规则仅用于方便用户自己解决端口冲突等问题，如果你通过配置代理规则的方式来实现正向代理，即代表你已知晓并愿意承担该行为所带来的法律风险，并承诺你所做的一切行为与开发者无关
-
 6. **内置代理规则**: 即 Sheas Cealer 初次安装时内置的代理规则，与伪造规则相同，Sheas Cealer 自动更新时不会覆盖已有的代理规则
