@@ -5,3 +5,5 @@
 * **内置 Clash (Cealing-Clash.exe)**: [Clash 存储库的 Github Release](https://github.com/Dreamacro/clash/releases)
 
 * **Clash 配置文件 (Country.mmdb)**: [Jsdelivr](https://cdn.jsdelivr.net/npm/geolite2-country/)
+
+> 注: 除此之外，以上所有配置文件还可以在 Sheas Cealer 的安装根目录下获取
