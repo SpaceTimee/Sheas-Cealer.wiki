@@ -1,6 +1,6 @@
 ## 0. 前期准备
 1. 安装较新版本的 [Windows](https://www.microsoft.com/zh-cn/software-download) & [Visual Studio](https://visualstudio.microsoft.com/zh-hans/downloads/) & [.Net5 开发环境](https://dotnet.microsoft.com/zh-cn/download/dotnet/5.0) 并适当配置
-2. 参考 [Sheas-Cealer-Archive](https://github.com/SpaceTimee/Sheas-Cealer/wiki/Sheas-Cealer-Archive) 下载较新版本的所需文件
+2. 参考 [Sheas Cealer Archive](https://github.com/SpaceTimee/Sheas-Cealer/wiki/Sheas-Cealer-Archive) 下载较新版本的所需文件
 3. 克隆本项目
 
 ## 1. 填充 Cealing-Clash.exe 及其配置文件 (0.0.0 ~ 1.0.0 版本跳过此步骤)
