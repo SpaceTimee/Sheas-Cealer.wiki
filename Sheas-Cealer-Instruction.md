@@ -1,4 +1,4 @@
-## TL;NR
+## TL;NR (如果看不懂下面的教程就照着这个做)
 点浏览，找到 Edge (msedge.exe) 或者 Chrome (chrome.exe)，点**更新规则**，弹窗点确定，点**启动伪造**，Enjoy!
 
 ## 前期准备
