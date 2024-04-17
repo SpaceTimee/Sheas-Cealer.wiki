@@ -1,3 +1,6 @@
+## TL;NR
+点浏览，找到 Edge (msedge.exe) 或者 Chrome (chrome.exe)，点**更新规则**，弹窗点确定，点**启动伪造**，Enjoy!
+
 ## 前期准备
 软件运行依赖 .Net8 运行环境 (Runtime 和 SDK)，如有需要可在[此处](https://dotnet.microsoft.com/zh-cn/download/dotnet/8.0)下载
 
