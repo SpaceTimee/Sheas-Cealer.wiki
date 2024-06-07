@@ -8,7 +8,7 @@
 点击输入框左侧按钮切换设置模式，直到输入框中出现文件路径的提示，在输入框中填入任意一个以 Chromium 作为内核的浏览器的 绝对路径 (包括但不限于 [Chrome](https://www.google.com/intl/zh-CN/chrome/)，[Edge](https://www.microsoft.com/zh-cn/edge)，[Brave](https://brave.com/zh/download/)) 即可，点击**浏览路径**可以通过选择所需文件的方式完成填写操作
 
 ## 填写上游链接 (如果不清楚如何填写请不要修改)
-点击输入框左侧按钮切换设置模式，直到输入框中出现上游链接的提示，在输入框中填入任意一个上游伪造规则的链接即可，这个链接会在更新规则时作为更新源使用，点击**重置链接**可以将上游链接还原为默认设置 (默认为[内置伪造规则](https://github.com/SpaceTimee/Cealing-Host)的[上游镜像链接](https://gitlab.com/SpaceTimee/Cealing-Host/raw/main/Cealing-Host.json)，内置伪造规则已包含大部分主流网站，Sheas Cealer 每次发行新版时也会默认内置最新的内置伪造规则)
+点击输入框左侧按钮切换设置模式，直到输入框中出现上游链接的提示，在输入框中填入任意一个上游伪造规则的链接即可，这个链接会在更新规则时作为更新源使用，点击**重置链接**可以将上游链接还原为默认设置 (默认为[内置伪造规则](https://github.com/SpaceTimee/Cealing-Host)的[上游镜像链接](https://gitlab.com/SpaceTimee/Cealing-Host/raw/main/Cealing-Host.json)，内置伪造规则包含大部分主流网站，Sheas Cealer 每次发行新版时也会默认内置最新的内置伪造规则)
 
 ## 填写额外参数 (如果不清楚如何填写请留空)
 点击输入框左侧按钮切换设置模式，直到输入框中出现额外参数的提示，在输入框中填入任意额外的 Chromium 启动参数即可，这些参数会在启动 SNI 伪造时与 伪造所需的参数 一起注入浏览器，点击**清除参数**可以将额外参数清空
@@ -23,9 +23,16 @@
 点击**更新规则**将自动向上游链接同步最新的 Cealing-Host.json 文件 (伪造规则) (>= 1.1.0)，通过 Sheas Cealer Setup 的方式更新 Sheas Cealer 本体时 已有的伪造规则不会被覆盖 (< 1.1.0 仅可通过手动修改覆盖的方式更新伪造规则)
 
 ## 软件不适用于
-1. 所有 网站可用的 ip地址 均被 ip封锁 的网站
-2. 所有 网站可接受的 SNI信息 均被 SNI阻断 的网站
-3. 所有 网站可接受的 SSL/TLS证书 均无法直连获取的网站 (如果你愿意让 Sheas Cealer 直连你的网站，请不要将 SSL/TLS 加密模式设置的过于严格)
+* 所有 网站可用的 ip地址 均被 ip封锁 的网站
+* 所有 网站可接受的 SNI信息 均被 SNI阻断 的网站
+* 所有 网站可接受的 SSL/TLS证书 均无法直连获取的网站 (如果你愿意让 Sheas Cealer 直连你的网站，请不要将 SSL/TLS 加密模式设置的过于严格)
+
+## 启动参数
+* -b: 浏览器路径 (BrowserPath)
+* -u: 上游链接 (UpstreamUrl)
+* -e: 额外参数 (ExtraArgs)
+
+> 例如: .\Sheas-Cealer -b "C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" -u "https://gitlab.com/SpaceTimee/Cealing-Host/raw/main/Cealing-Host.json" -e "--proxy-server=\\"127.0.0.1\\""
 
 ## 窗口热键
 * 关闭任何子窗口: Esc
