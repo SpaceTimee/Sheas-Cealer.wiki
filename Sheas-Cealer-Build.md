@@ -7,7 +7,7 @@
 2. 在安装目录下找到 Sheas-Core.dll 和 Ona-Core.dll
 3. 在 Sheas-Cealer 项目的依赖项中引用这些文件
 
-## 2. 填充 Cealing-Nginx.exe & Cealing-Mihomo.exe (可选)
+## 2. 填充 Cealing-Nginx.exe & Cealing-Mihomo.exe (可选，用于激活全局代理功能)
 1. 下载 Nginx 可执行文件并重命名为 Cealing-Nginx.exe
 2. 下载 Mihomo 可执行文件并重命名为 Cealing-Mihomo.exe
 3. 将 Cealing-Nginx.exe 和 Cealing-Mihomo.exe 放置在 Sheas-Cealer.exe 的生成目录下
