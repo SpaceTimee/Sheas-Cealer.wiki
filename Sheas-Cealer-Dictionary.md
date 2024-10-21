@@ -2,7 +2,7 @@
 
 2. **伪造规则 / Cealing Host**: 即 Sheas Cealer 安装根目录下的 Cealing-Host-*.json 配置文件 (星号为通配符)，定义了 Sheas Cealer 应对哪些网站进行 SNI 伪造 以及如何伪造，Sheas Cealer 内部会依次读取所有伪造规则，有关如何如何编辑伪造规则，请参阅 [Sheas Cealer Documentation](https://github.com/SpaceTimee/Sheas-Cealer/wiki/Sheas-Cealer-Documentation#%E7%BC%96%E8%BE%91%E4%BC%AA%E9%80%A0%E8%A7%84%E5%88%99-%E5%A6%82%E6%9E%9C%E4%B8%8D%E6%B8%85%E6%A5%9A%E5%A6%82%E4%BD%95%E7%BC%96%E8%BE%91%E8%AF%B7%E4%B8%8D%E8%A6%81%E4%BF%AE%E6%94%B9)
 
-3. **本地伪造规则 & 上游伪造规则**: 本地伪造规则即 Sheas Cealer 安装根目录下的 Cealing-Host-Local.json 配置文件，可通过点击 Sheas Cealer 主窗口上的**编辑本地规则**打开，点击**更新上游规则**不会对该文件造成影响，用户可在其中写入自定义规则。上游规则即 Sheas Cealer 安装根目录下的 Cealing-Host-Upstream.json 配置文件，可通过点击 Sheas Cealer 主窗口上的**编辑上游规则**打开，点击**更新上游规则**会从上游链接下载伪造规则并覆盖该文件
+3. **本地伪造规则 & 上游伪造规则**: 本地伪造规则即 Sheas Cealer 安装根目录下的 Cealing-Host-L.json 配置文件，可通过点击 Sheas Cealer 主窗口上的**编辑本地规则**打开，点击**更新上游规则**不会对该文件造成影响，用户可在其中写入自定义规则。上游规则即 Sheas Cealer 安装根目录下的 Cealing-Host-U.json 配置文件，可通过点击 Sheas Cealer 主窗口上的**编辑上游规则**打开，点击**更新上游规则**会从上游链接下载伪造规则并覆盖该文件
 
 3. **内置伪造规则**: 即 Sheas Cealer 的默认上游规则，由 Sheas Cealer 官方持续维护
 
