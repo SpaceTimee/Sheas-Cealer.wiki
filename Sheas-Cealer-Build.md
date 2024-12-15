@@ -29,8 +29,8 @@
 >   <summary>步骤 2, 3 的 cmd 替代指令 (修改 &lt;Path&gt; 为 Sheas Cealer 安装目录)</summary>
 >   
 >   ```cmd
->   mkdir ..\Sheas-Core\bin\Release
->   copy <Path>\Sheas-Core.dll ..\Sheas-Core\bin\Release
+>   mkdir ..\Sheas-Core\bin\Release\net8.0-windows10.0.26100.0
+>   copy <Path>\Sheas-Core.dll ..\Sheas-Core\bin\Release\net8.0-windows10.0.26100.0
 >   mkdir ..\Ona-Core\bin\Release\net8.0-windows10.0.26100.0
 >   copy <Path>\Ona-Core.dll ..\Ona-Core\bin\Release\net8.0-windows10.0.26100.0
 >   ```
@@ -40,8 +40,8 @@
 >   <summary>步骤 2, 3 的 bash 替代指令 (修改 &lt;Path&gt; 为 Sheas Cealer 安装目录)</summary>
 >   
 >   ```bash
->   mkdir -p ../Sheas-Core/bin/Release
->   cp <Path>/Sheas-Core.dll ../Sheas-Core/bin/Release
+>   mkdir -p ../Sheas-Core/bin/Release/net8.0-windows10.0.26100.0
+>   cp <Path>/Sheas-Core.dll ../Sheas-Core/bin/Release/net8.0-windows10.0.26100.0
 >   mkdir -p ../Ona-Core/bin/Release/net8.0-windows10.0.26100.0
 >   cp <Path>/Ona-Core.dll ../Ona-Core/bin/Release/net8.0-windows10.0.26100.0
 >   ```
