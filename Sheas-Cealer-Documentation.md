@@ -4,7 +4,7 @@
 
 ## 前期准备
 1. 为了便于理解，阅读本教程前推荐先阅读 [Sheas Cealer Dictionary](https://github.com/SpaceTimee/Sheas-Cealer/wiki/Sheas-Cealer-Dictionary)
-2. 软件运行依赖 .Net8 运行时 (.NET Desktop Runtime)，如有需要可在[此处](https://dotnet.microsoft.com/zh-cn/download/dotnet/thank-you/runtime-desktop-8.0.11-windows-x64-installer)下载 (Win10 用户安装后可能需重启系统才能生效)
+2. 软件运行依赖 .Net8 运行时 (.NET Desktop Runtime)，如有需要可在[此处](https://dotnet.microsoft.com/zh-cn/download/dotnet/thank-you/runtime-desktop-8.0.11-windows-x64-installer)下载，Win10 用户安装后可能需重启系统才能生效 (Scd 版本由于内置 .Net 运行时可跳过此步骤)
 
 ## 填写浏览器路径 (如果不清楚如何填写请参考 [TL;NR](https://github.com/SpaceTimee/Sheas-Cealer/wiki/Sheas-Cealer-Documentation/_edit#tlnr-%E5%A6%82%E6%9E%9C%E7%9C%8B%E4%B8%8D%E6%87%82%E4%B8%8B%E9%9D%A2%E7%9A%84%E6%95%99%E7%A8%8B%E8%AF%B7%E7%85%A7%E7%9D%80%E8%BF%99%E6%9D%A1%E5%81%9A))
 点击输入框左侧按钮切换设置模式，直到输入框中出现**文件路径**的提示，在输入框中填入任意一个以 Chromium 作为内核的浏览器的 绝对路径 (包括但不限于 [Chrome](https://www.google.com/intl/zh-CN/chrome/)，[Edge](https://www.microsoft.com/zh-cn/edge)，[Brave](https://brave.com/zh/download/)) 即可，点击**浏览路径**可以通过选择文件的方式完成填写
