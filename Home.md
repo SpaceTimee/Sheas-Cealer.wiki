@@ -1,5 +1,3 @@
-* **Sheas Cealer Archive**: 配置文件存档
-
 * **Sheas Cealer Build**: 项目构建文档
 
 * **Sheas Cealer Dictionary**: 词汇解释文档
