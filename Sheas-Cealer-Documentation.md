@@ -19,7 +19,7 @@
 点击**启动伪造**将自动打开所选浏览器，浏览器打开后 Sheas Cealer 将自动关闭，可以通过长按**启动伪造**阻止 Sheas Cealer 的自动关闭
 
 ## 编辑伪造规则 (如果不清楚如何编辑请不要修改)
-点击**编辑本地规则**或**编辑上游规则**将自动打开对应的伪造规则文件，其中本地规则优先级高于上游规则，详细文档格式参考 [Cealing Host Documentation](https://github.com/SpaceTimee/Cealing-Host/wiki/Cealing-Host-Documentation)，修改后保存即可生效
+点击**编辑本地规则**或**编辑上游规则**将自动打开对应的伪造规则文件，其中本地规则优先级高于上游规则，详细伪造规则格式参考 [Cealing Host Documentation](https://github.com/SpaceTimee/Cealing-Host/wiki/Cealing-Host-Documentation)，修改后保存即可生效
 
 ## 更新伪造规则
 点击**更新规则**将自动从上游链接下载最新的伪造规则并覆盖上游伪造规则，通过 Sheas Cealer Setup 的方式更新 Sheas Cealer 本体时，已有的伪造规则不会受到影响
