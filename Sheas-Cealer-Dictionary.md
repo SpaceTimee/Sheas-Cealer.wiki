@@ -6,4 +6,4 @@
 
 3. **内置伪造规则**: 即 Sheas Cealer 的默认上游规则，由 Sheas Cealer 官方持续维护
 
-4. **Cealing Host 存储库**: 即[该存储库](https://github.com/SpaceTimee/Cealing-Host)，用于管理最新的内置伪造规则，Sheas Cealer 默认使用该存储库的伪造规则作为上游规则
+4. **Cealing Host 存储库**: 即[该存储库](https://github.com/SpaceTimee/Cealing-Host)，用于管理最新的内置伪造规则，Sheas Cealer 默认使用该存储库的伪造规则 (或其镜像) 作为上游规则
