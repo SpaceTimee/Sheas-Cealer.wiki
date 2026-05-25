@@ -1,6 +1,6 @@
-* **[Build](/build)**: 项目构建文档
+* **[Build](build)**: 项目构建文档
 
-* **[Docs](/docs)**: 软件食用文档
+* **[Docs](docs)**: 软件食用文档
 
 * **[Glossary](glossary)**: 词汇解释文档
 
