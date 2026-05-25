@@ -1,10 +1,10 @@
 # 术语
 
 ## SNI 伪造
-即[域前置技术](https://zh.wikipedia.org/wiki/%E5%9F%9F%E5%89%8D%E7%BD%AE)，通过修改 SNI 头的方式可有效抵御中间人攻击，但 Sheas Cealer 不应用于规避审查
+即[域前置技术](https://zh.wikipedia.org/wiki/域前置)，通过修改 SNI 头的方式可有效抵御中间人攻击，但 Sheas Cealer 不应用于规避审查
 
 ## 伪造规则 / Cealing Host
-即 Sheas Cealer 安装目录下的 Cealing-Host-*.json 配置文件 (星号为通配符)，定义了 Sheas Cealer 应对哪些网站进行 SNI 伪造 以及如何伪造，Sheas Cealer 按字母顺序依次读取所有伪造规则，有关如何如何编辑伪造规则，请参阅 [Docs](docs#编辑伪造规则)
+即 Sheas Cealer 安装目录下的 Cealing-Host-*.json 配置文件 (星号为通配符)，定义了 Sheas Cealer 应对哪些网站进行 SNI 伪造 以及如何伪造，Sheas Cealer 按字母顺序依次读取所有伪造规则，有关如何如何编辑伪造规则，请参阅 [指南](docs#编辑伪造规则)
 
 ## 本地伪造规则 & 上游伪造规则
 本地伪造规则即 Sheas Cealer 安装目录下的 Cealing-Host-L.json 配置文件，用于存放用户的自定义规则，可通过点击 Sheas Cealer 主窗口上的**编辑本地规则**打开，点击**更新上游规则**不会对该文件造成影响。上游规则即 Sheas Cealer 安装目录下的 Cealing-Host-U.json 配置文件，用于与上游规则源同步，可通过点击 Sheas Cealer 主窗口上的**编辑上游规则**打开，点击**更新上游规则**会从上游链接下载伪造规则并覆盖该文件。本地伪造规则的优先级高于上游伪造规则
