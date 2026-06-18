@@ -13,7 +13,7 @@
 ## 填写浏览器路径
 点击输入框左侧按钮切换设置模式，直到输入框中出现**文件路径**的提示，在输入框中填入任意一个以 Chromium 作为内核的浏览器的 绝对路径 (包括但不限于 [Chrome](https://www.google.com/intl/zh-CN/chrome/)，[Edge](https://www.microsoft.com/zh-cn/edge)，[Brave](https://brave.com/zh/download/)) 即可，点击**浏览路径**可以通过选择文件的方式完成填写
 
-**请注意：您的浏览器内核必须小于等于141.0.7356.0版本，Sheas Cealer无法对高于该版本的Chromium内核浏览器进行伪造**
+* **请注意：您的浏览器内核必须小于等于141.0.7356.0版本，Sheas Cealer无法对高于该版本的Chromium内核浏览器进行伪造** *
 
 > 如果不清楚如何填写请参考 [TL;NR](#tl-nr)
 
